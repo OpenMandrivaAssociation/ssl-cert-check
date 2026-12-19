@@ -1,7 +1,7 @@
 Summary:	SSL certificate expiration checker
 Name:		ssl-cert-check
 Version:	4.11
-Release:	1
+Release:	2
 License:	BSD-like
 Group:		Monitoring
 URL:		https://prefetch.net/code/ssl-cert-check.html
@@ -19,7 +19,7 @@ digital certificate.
 
 %setup -q -c -T
 bzcat %{SOURCE0} > %{name}
-%patch0 -p0
+%patch 0 -p0
 
 %build
 
